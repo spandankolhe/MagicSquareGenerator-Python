@@ -58,17 +58,17 @@ This project helps practice:
     ```
 4. Enter an odd number when prompted.
 
-For input:
-```bash
-enter odd number number which square matrix you want : 3
-```
+    For input:
+    ```bash
+    enter odd number number which square matrix you want : 3
+    ```
 
-Possible output:
-```python
-2 7 6
-9 5 1
-4 3 8
-```
+    Possible output:
+    ```python
+    2 7 6
+    9 5 1
+    4 3 8
+    ```
 
 ## Learning purpose
 
